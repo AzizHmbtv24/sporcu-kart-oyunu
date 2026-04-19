@@ -1,0 +1,24 @@
+Futbol, Lionel Messi, Barcelona, 95-88-92, 80, 100, ClutchPlayer
+Futbol, Cristiano Ronaldo, Real Madrid, 90-92-85, 85, 100, Finisher
+Futbol, Neymar Jr, PSG, 88-85-80, 75, 100, Legend
+Futbol, Kylian Mbappe, PSG, 92-78-88, 90, 100, Veteran
+Futbol, Robert Lewandowski, Bayern, 93-80-90, 82, 100, Captain
+Futbol, Erling Haaland, ManCity, 91-75-89, 88, 100, Defender
+Futbol, Kevin De Bruyne, ManCity, 85-95-82, 78, 100, YetenekYok
+Futbol, Luka Modric, Real Madrid, 82-90-78, 80, 100, Captain
+Basketbol, LeBron James, Lakers, 90-85-88, 85, 100, ClutchPlayer
+Basketbol, Stephen Curry, Warriors, 88-98-95, 80, 100, Finisher
+Basketbol, Kevin Durant, Suns, 92-90-88, 82, 100, Legend
+Basketbol, Giannis Antetokounmpo, Bucks, 95-75-85, 90, 100, Veteran
+Basketbol, Nikola Jokic, Nuggets, 88-82-92, 78, 100, Captain
+Basketbol, Joel Embiid, 76ers, 90-80-88, 85, 100, Defender
+Basketbol, Luka Doncic, Mavericks, 87-88-90, 80, 100, YetenekYok
+Basketbol, Jayson Tatum, Celtics, 88-85-87, 82, 100, Captain
+Voleybol, Wilfredo Leon, Polonya, 92-85-95, 80, 100, ClutchPlayer
+Voleybol, Ivan Zaytsev, Italya, 88-82-90, 78, 100, Finisher
+Voleybol, Earvin Ngapeth, Fransa, 85-88-87, 82, 100, Legend
+Voleybol, Maxim Mikhaylov, Rusya, 90-80-88, 85, 100, Veteran
+Voleybol, Osmany Juantorena, Italya, 87-85-90, 80, 100, Captain
+Voleybol, Bartosz Kurek, Polonya, 91-83-89, 88, 100, Defender
+Voleybol, Facundo Conte, Arjantin, 86-87-88, 78, 100, YetenekYok
+Voleybol, Yuki Ishikawa, Japonya, 84-86-85, 80, 100, Captain
